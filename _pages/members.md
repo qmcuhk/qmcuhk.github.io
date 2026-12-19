@@ -51,6 +51,7 @@ banner-path: banner-members.jpg
         <a href="mailto:{{member.email}}"><i class="fa-solid fa-envelope"></i></a> 
         <a href="{{member.github}}"><i class="fa-brands fa-github"></i></a>  
         {% if member.name == "Prof. Qisi Wang" %}
+            <a href="https://scholar.google.com/citations?user=f73__XkAAAAJ&amp;hl=en" aria-label="Google Scholar"><img src="{{ '/assets/icons/google_logo.png' | relative_url }}" alt="Google Scholar" style="width:1em;height:1em;vertical-align:middle"></a>
             <a href="{{member.linkedin}}"><i class="fa-brands fa-linkedin"></i></a>
         {% else %}
             <a href="{{member.twitter}}"><i class="fa-brands fa-twitter"></i></a>  
