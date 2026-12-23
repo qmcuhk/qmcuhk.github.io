@@ -10,7 +10,7 @@ phd:
 email: ychan@link.cuhk.edu.hk
 twitter: 
 github: kittenK531
-start_date: 2023-08-01
+start_date: 2024-08-01
 ordering: 4
 end_date: 
 post-stay-position: 
